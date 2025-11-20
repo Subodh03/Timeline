@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f9fb;
+}
+
+.timeline-section {
+    width: 100%;
+    padding: 60px 0;
+    position: relative;
+    align-items: center;
+    margin-top: 10%;
+}
+
+.timeline-line {
+    width: 90%;
+    height: 4px;
+    background: #12b9b5;
+    margin: 40px auto;
+    border-radius: 4px;
+}
+
+.timeline-wrapper {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: -35px; 
+}
+
+.timeline-item {
+    text-align: center;
+    position: relative;
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    background: #0387d4;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    position: relative;
+    top: -50px;
+}
+
+.dot.active {
+    background: #16d39a; 
+     
+}
+
+.card {
+    background: white;
+    padding: 25px 20px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #0274c9;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #4a4a4a;
+    line-height: 1.5;
+    font-size: 14px;
+}
